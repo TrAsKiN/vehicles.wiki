@@ -1,5 +1,6 @@
 # `server.cfg` variables
 
+- `setr logLevel 2`
 - `setr blinkersSystem 1`
 - `setr doorsSystem 0`
 - `setr ejectionSystem 1`
