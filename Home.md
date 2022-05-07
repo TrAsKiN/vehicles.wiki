@@ -10,7 +10,6 @@ Configure and manage your FiveM server vehicles easily via variables in your `se
 - Customization via `server.cfg`
 - Possibility to add your own functions easily
 - Synchronization and realistic vehicle management
-  - Persistent stolen vehicles
   - Fuel consumption
   - Engine failure
   - Engine power based on engine health
