@@ -12,20 +12,11 @@
   - *gForce*: number
   - *time*: integer
   - *message*: string
-- `vehicle:data:sync`
-  - *vehicles*: table *[vehicleNetId: vehicleData]*
-- `vehicle:data:synced`
-  - *vehicles*: table *[vehicleNetId: vehicleData]*
 
 ## Server-side events
 
-- `vehicle:data:init`
 - `vehicle:player:eject`
   - *velocity*: vector3
-- `vehicle:data:toSync`
-  - *vehicle*: number
-  - *property*: string
-  - *value*: any
 
 # Useful functions
 
@@ -38,18 +29,17 @@ Here is a list of useful functions. To use the functions, just call them in the 
 
 ### Getters
 
-- `getLocale()`: returns a table containing all texts in the selected language
-- `getSeatbeltStatus()`: returns the status of the seat belt
-- `getSpeedLimit()`: returns the speed limit in kilometers per hour
-- `getSyncedData(vehicle)`: returns the synchronized data for the vehicle in argument or `nil` if there is no synchronized data
-- `getVehicleAhead()`: returns the empty vehicle in front of the player
-- `hasGps()`: returns if a gps is owned
-- `isLimited()`: returns if the limiter is activated
-- `isVehicleEmpty()`: returns if the vehicle is empty
+* `getLocale()`: returns a table containing all texts in the selected language
+* `getSeatbeltStatus()`: returns the status of the seat belt
+* `getSpeedLimit()`: returns the speed limit in kilometers per hour
+* `getVehicleAhead()`: returns the empty vehicle in front of the player
+* `hasGps()`: returns if a gps is owned
+* `isLimited()`: returns if the limiter is activated
+* `isVehicleEmpty()`: returns if the vehicle is empty
 
 ### Setters
 
-- `engineToggle(vehicle, state)`: toggle engine status
-- `registerFunction(name, data, entered, looped, exited)`: register main functions
-- `registerHasGps(callback)`: register callback indicating owned gps
-- `resetLimiter(vehicle)`: reset the limiter
+* `engineToggle(vehicle, state, options)`: toggle engine status (`options{instantly = false, preventRestart = false, halt = nil}`)
+* `registerFunction(name, data, entered, looped, exited)`: register main functions
+* `registerHasGps(callback)`: register callback indicating owned gps
+* `resetLimiter(vehicle)`: reset the limiter
