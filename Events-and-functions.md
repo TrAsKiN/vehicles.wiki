@@ -39,7 +39,7 @@ Here is a list of useful functions. To use the functions, just call them in the 
 
 ### Setters
 
-* `engineToggle(vehicle, state, options)`: toggle engine status (`options{instantly = false, preventRestart = false, halt = nil}`)
+* `engineToggle(vehicle, state, options)`: toggle engine status (`options`: `{instantly = false, preventRestart = false, halt = nil}`)
 * `registerFunction(name, data, entered, looped, exited)`: register main functions
 * `registerHasGps(callback)`: register callback indicating owned gps
 * `resetLimiter(vehicle)`: reset the limiter
