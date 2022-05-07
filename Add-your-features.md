@@ -55,9 +55,9 @@ local entered = function (vehicle, data)
     local maxFuel = GetVehicleHandlingFloat(vehicle, 'CHandlingData', 'fPetrolTankVolume')
     if maxFuel == 0.0 then
         data.isElectric = true
-        local vehicleData = exports.vehicles:getSyncedData(vehicle)
-        if vehicleData then
-            data.batteryLevel = vehicleData.batteryLevel
+        local batteryLevel = Entity(vehicle).state.batteryLevel
+        if batteryLevel then
+            data.batteryLevel = batteryLevel
         end
     end
     return data
@@ -95,11 +95,11 @@ local looped = function (vehicle, data)
 end
 ```
 
-And that's it! Let's not forget to synchronize the battery data of the vehicle when the player leaves it with the event `vehicle:data:toSync` and to reset the variables.
+And that's it! Let's not forget to synchronize the battery data of the vehicle when the player leaves it with state bag and reset the variables.
 
 ```lua
 local exited = function (vehicle, data)
-    TriggerServerEvent('vehicle:data:toSync', VehToNet(vehicle), 'batteryLevel', data.batteryLevel)
+    Entity(vehicle).state:set('batteryLevel', data.batteryLevel, true)
     data.isElectric = false
     data.batteryLevel = 100.0
     return data
@@ -136,9 +136,9 @@ local entered = function (vehicle, data)
     local maxFuel = GetVehicleHandlingFloat(vehicle, 'CHandlingData', 'fPetrolTankVolume')
     if maxFuel == 0.0 then
         data.isElectric = true
-        local vehicleData = exports.vehicles:getSyncedData(vehicle)
-        if vehicleData then
-            data.batteryLevel = vehicleData.batteryLevel
+        local batteryLevel = Entity(vehicle).state.batteryLevel
+        if batteryLevel then
+            data.batteryLevel = batteryLevel
         end
     end
     return data
@@ -172,7 +172,7 @@ local looped = function (vehicle, data)
 end
 
 local exited = function (vehicle, data)
-    TriggerServerEvent('vehicle:data:toSync', VehToNet(vehicle), 'batteryLevel', data.batteryLevel)
+    Entity(vehicle).state:set('batteryLevel', data.batteryLevel, true)
     data.isElectric = false
     data.batteryLevel = 100.0
     return data
