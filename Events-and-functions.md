@@ -44,5 +44,5 @@ Here is a list of useful functions. To use the functions, just call them in the 
 * `registerHasGps(callback)`: register callback indicating owned gps
 * `registerHasKey(callback)`: register the callback indicating if the player has the key of the vehicle in parameter
 * `resetLimiter(vehicle)`: reset the limiter
-* `overrideAuthorizedVehicles(vehicles)`: override the array of authorized vehicles (format: `key` -> hash key of the model, `value` -> boolean true for allowed)
+* `overrideAuthorizedVehicles(vehicles)`: override the array of authorized vehicles (format: `key` -> hash key of the model, `value` -> boolean true for allowed ([see original](https://github.com/TrAsKiN/vehicles/blob/main/data/authorizedVehicles.json)))
 * `resetAuthorizedVehicles()`: resets the table of authorized vehicles
