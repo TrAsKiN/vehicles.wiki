@@ -42,4 +42,5 @@ Here is a list of useful functions. To use the functions, just call them in the 
 * `engineToggle(vehicle, state, options)`: toggle engine status (`options`: `{instantly = false, preventRestart = false, halt = nil --[[distance number]]}`)
 * `registerFunction(name, data, entered, looped, exited)`: register main functions
 * `registerHasGps(callback)`: register callback indicating owned gps
+* `registerHasKey(callback)`: register the callback indicating if the player has the key of the vehicle in parameter
 * `resetLimiter(vehicle)`: reset the limiter
