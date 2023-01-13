@@ -15,7 +15,7 @@ The functions take as input the array of values defined in `data` and **must** r
 
 ## Example
 
-For the example we will integrate a simple management of the battery consumption for electric vehicles. We will assume that the installation file is `vehicles`.
+For the example we will integrate a simple management of the battery consumption for electric vehicles. We will assume that the installation folder is `vehicles`.
 
 Let's start by making a new module by creating a folder that we will name `battery`. Let's quickly add the file `fxmanifest.lua` in which we write these lines:
 
