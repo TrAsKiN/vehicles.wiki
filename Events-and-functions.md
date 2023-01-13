@@ -32,7 +32,7 @@ Here is a list of useful functions. To use the functions, just call them in the 
 * `getLocale()`: returns a table containing all texts in the selected language
 * `getSeatbeltStatus()`: returns the status of the seat belt
 * `getSpeedLimit()`: returns the speed limit in kilometers per hour
-* `getVehicleAhead()`: returns the empty vehicle in front of the player
+* `getVehicleAhead()`: returns the vehicle in front of the player
 * `hasGps()`: returns if a gps is owned
 * `isLimited()`: returns if the limiter is activated
 * `isVehicleEmpty()`: returns if the vehicle is empty
